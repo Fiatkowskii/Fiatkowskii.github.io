@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "3.13.0",
-  "apk": "https://fiatkowskii.github.io/app/PlayLivre-3.13.0.apk",
-  "sha256": "624f9876e7695ea80190d6dd45c145d07b10e3499a871cb6becb2bca5edb7901",
-  "notes": "Visual novo: Principal em creme e coral com títulos desenhados, player escuro com as ações principais à mostra (o resto em Mais), capítulos e descrição em cartões, e aba Música com botão grande de reconhecer música e paradas numeradas."
+  "versionCode": 29,
+  "versionName": "3.14.0",
+  "apk": "https://fiatkowskii.github.io/app/PlayLivre-3.14.0.apk",
+  "sha256": "ee5d81c4cf1d3de4985f348db1cc0f0b52bfa9d1fb16dc26fdd3be6833086962",
+  "notes": "Tela da letra (Só a letra) renovada: barra com Voltar e Original/Tradução, linha atual grande e brilhando no meio da tela, e barra de baixo com sincronia, exibição, tempo e progresso. Nova tradução da letra para o português."
 }
