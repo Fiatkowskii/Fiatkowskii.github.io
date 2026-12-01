@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "3.14.0",
-  "apk": "https://fiatkowskii.github.io/app/PlayLivre-3.14.0.apk",
-  "sha256": "ee5d81c4cf1d3de4985f348db1cc0f0b52bfa9d1fb16dc26fdd3be6833086962",
-  "notes": "Tela da letra (Só a letra) renovada: barra com Voltar e Original/Tradução, linha atual grande e brilhando no meio da tela, e barra de baixo com sincronia, exibição, tempo e progresso. Nova tradução da letra para o português."
+  "versionCode": 30,
+  "versionName": "3.15.0",
+  "apk": "https://fiatkowskii.github.io/app/PlayLivre-3.15.0.apk",
+  "sha256": "8eba51ecffb3f702dbc1ad9a683f6a94dda22614d08703ae8680a30de8f10014",
+  "notes": "Nunca mais preso no player: o voltar sempre leva à Principal (mesmo quando o player foi aberto pela notificação, por um link ou depois da janela flutuante), novo botão ⌄ no vídeo para ir ao início com a música tocando, e a notificação abre o player com o menu por trás."
 }
