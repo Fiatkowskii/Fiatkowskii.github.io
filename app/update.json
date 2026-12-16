@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "3.16.0",
-  "apk": "https://fiatkowskii.github.io/app/PlayLivre-3.16.0.apk",
-  "sha256": "ea60ab94a548ac0698129905dafc5281d4a0cf20dd2d6014a97372414f47270e",
-  "notes": "Vídeos carregam mais rápido e destravam sozinhos: a imagem é baixada em pedaços (muito mais rápida), se travar o app pede de novo e, se repetir, baixa a qualidade; o próximo da fila já fica pronto; a imagem começa ligada desde o início."
+  "versionCode": 32,
+  "versionName": "3.17.0",
+  "apk": "https://fiatkowskii.github.io/app/PlayLivre-3.17.0.apk",
+  "sha256": "d2e60c09f5d3a04b6a1542afecdb42ce81e8019ed3605d51abc2a5d082f8f131",
+  "notes": "Microfone com comandos de voz (tocar…, mix de…, pausar, continuar, próxima, voltar) nas abas Buscar e Música; atalhos no ícone, botões na barra de atalhos rápidos e widget na tela inicial; botão flutuante para reconhecer música em cima de qualquer app (Instagram, TikTok…); nova seção Ajustes → Voz e atalhos para ligar, desligar e personalizar tudo."
 }
