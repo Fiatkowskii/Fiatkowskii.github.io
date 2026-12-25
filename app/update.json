@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "3.17.0",
-  "apk": "https://fiatkowskii.github.io/app/PlayLivre-3.17.0.apk",
-  "sha256": "d2e60c09f5d3a04b6a1542afecdb42ce81e8019ed3605d51abc2a5d082f8f131",
-  "notes": "Microfone com comandos de voz (tocar…, mix de…, pausar, continuar, próxima, voltar) nas abas Buscar e Música; atalhos no ícone, botões na barra de atalhos rápidos e widget na tela inicial; botão flutuante para reconhecer música em cima de qualquer app (Instagram, TikTok…); nova seção Ajustes → Voz e atalhos para ligar, desligar e personalizar tudo."
+  "versionCode": 33,
+  "versionName": "3.17.1",
+  "apk": "https://fiatkowskii.github.io/app/PlayLivre-3.17.1.apk",
+  "sha256": "83e676a47309a536518a5832f7915277f67ff88481465ff014b8c5a44772241d",
+  "notes": "Reconhecer música em outros apps ficou fácil de achar: botão “Reconhecer em outros apps” na aba Música. O botão flutuante agora ouve o som do próprio celular (Instagram, TikTok…), funciona com fone e, se o app não liberar o som, usa o microfone sozinho. Biblioteca do YouTube atualizada (v0.27.2)."
 }
